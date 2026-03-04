@@ -1,6 +1,6 @@
 # Hospital-Emergency-Room-Dashboard-Power-BI-Project
 
-### **Link to Live Interactive DashBoard**: [Power BI DashBoard](https://app.powerbi.com/view?r=eyJrIjoiMDc0NjA5NTQtMzM3NS00ZmI2LTlmYzgtODliMTA2YjAyY2RjIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
+### **Link to Live Interactive DashBoard**: [Power BI DashBoard](https://app.powerbi.com/view?r=eyJrIjoiMDc0NjA5NTQtMzM3NS00ZmI2LTlmYzgtODliMTA2YjAyY2RjIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=37601c4026c7e95a7828)
 
 📌 Project Overview
 
